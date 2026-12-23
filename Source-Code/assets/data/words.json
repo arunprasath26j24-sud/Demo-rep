@@ -1,0 +1,222 @@
+[
+  {
+    "id": "w1",
+    "term": "Articulate",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ɑːrˈtɪk.jə.lət/",
+    "category": "Communication",
+    "definition": "Able to express ideas clearly and effectively.",
+    "example": "She gave an articulate explanation of the project.",
+    "synonyms": ["eloquent", "clear", "expressive"],
+    "tip": "Use it to praise someone who speaks or writes well under pressure."
+  },
+  {
+    "id": "w2",
+    "term": "Benevolent",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/bəˈnev.ə.lənt/",
+    "category": "Character",
+    "definition": "Kind and generous toward others.",
+    "example": "The benevolent mentor guided new learners patiently.",
+    "synonyms": ["kind", "generous", "caring"],
+    "tip": "The Latin root 'bene' means good—just like in 'benefit' and 'beneficial'."
+  },
+  {
+    "id": "w3",
+    "term": "Candid",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈkæn.dɪd/",
+    "category": "Communication",
+    "definition": "Honest and straightforward.",
+    "example": "His candid feedback helped me improve my writing.",
+    "synonyms": ["frank", "honest", "direct"],
+    "tip": "Candid implies truthfulness without being rude—great for constructive reviews."
+  },
+  {
+    "id": "w4",
+    "term": "Diligent",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈdɪl.ɪ.dʒənt/",
+    "category": "Growth",
+    "definition": "Showing careful and persistent effort.",
+    "example": "Diligent practice made her vocabulary stronger each week.",
+    "synonyms": ["hardworking", "attentive", "persistent"],
+    "tip": "Pair it with nouns like 'effort', 'study', 'student', or 'research'."
+  },
+  {
+    "id": "w5",
+    "term": "Eloquent",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈel.ə.kwənt/",
+    "category": "Communication",
+    "definition": "Fluent and persuasive in speaking or writing.",
+    "example": "The eloquent speaker inspired the whole class.",
+    "synonyms": ["persuasive", "fluent", "poetic"],
+    "tip": "Stronger than 'articulate'—eloquent suggests emotional impact as well as clarity."
+  },
+  {
+    "id": "w6",
+    "term": "Frugal",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈfruː.ɡəl/",
+    "category": "Thinking",
+    "definition": "Careful about spending money or using resources.",
+    "example": "He was frugal and saved money for his books.",
+    "synonyms": ["thrifty", "economical", "sparing"],
+    "tip": "Frugal is positive (smart saving), unlike 'cheap', which sounds negative."
+  },
+  {
+    "id": "w7",
+    "term": "Genuine",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈdʒen.ju.ɪn/",
+    "category": "Character",
+    "definition": "Real and sincere.",
+    "example": "She offered genuine praise after the presentation.",
+    "synonyms": ["authentic", "sincere", "real"],
+    "tip": "Works for both feelings ('genuine interest') and objects ('genuine leather')."
+  },
+  {
+    "id": "w8",
+    "term": "Humble",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈhʌm.bəl/",
+    "category": "Character",
+    "definition": "Not proud; modest about achievements.",
+    "example": "Despite winning, he remained humble and thanked his team.",
+    "synonyms": ["modest", "unassuming", "grounded"],
+    "tip": "Can also describe simple beginnings, like 'from humble origins'."
+  },
+  {
+    "id": "w9",
+    "term": "Innovate",
+    "partOfSpeech": "verb",
+    "pronunciation": "/ˈɪn.ə.veɪt/",
+    "category": "Growth",
+    "definition": "To introduce new ideas or methods.",
+    "example": "The students worked together to innovate a better solution.",
+    "synonyms": ["invent", "pioneer", "modernize"],
+    "tip": "Commonly followed by 'in' or 'by': 'innovate by simplifying the design'."
+  },
+  {
+    "id": "w10",
+    "term": "Keen",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/kiːn/",
+    "category": "Growth",
+    "definition": "Eager or very interested.",
+    "example": "He is keen to learn new words every day.",
+    "synonyms": ["eager", "enthusiastic", "sharp"],
+    "tip": "Use 'keen to + verb' or 'keen on + noun/verb-ing' in natural sentences."
+  },
+  {
+    "id": "w11",
+    "term": "Lucid",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈluː.sɪd/",
+    "category": "Communication",
+    "definition": "Easy to understand; clear.",
+    "example": "The teacher gave a lucid summary of the lesson.",
+    "synonyms": ["clear", "coherent", "transparent"],
+    "tip": "Ideal for describing explanations, writing, or arguments that feel effortless to follow."
+  },
+  {
+    "id": "w12",
+    "term": "Meticulous",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/məˈtɪk.jə.ləs/",
+    "category": "Thinking",
+    "definition": "Very careful and precise about details.",
+    "example": "Her meticulous notes made revision much easier.",
+    "synonyms": ["thorough", "precise", "careful"],
+    "tip": "Often used with 'about' or 'in': 'meticulous about formatting'."
+  },
+  {
+    "id": "w13",
+    "term": "Novel",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈnɒv.əl/",
+    "category": "Thinking",
+    "definition": "New and original.",
+    "example": "They proposed a novel approach to the vocabulary game.",
+    "synonyms": ["original", "fresh", "creative"],
+    "tip": "As a noun it means a book; as an adjective it describes fresh, unusual ideas."
+  },
+  {
+    "id": "w14",
+    "term": "Optimistic",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˌɒp.tɪˈmɪs.tɪk/",
+    "category": "Growth",
+    "definition": "Hopeful and confident about the future.",
+    "example": "He stayed optimistic even when the quiz was hard.",
+    "synonyms": ["hopeful", "positive", "upbeat"],
+    "tip": "Pair with 'about': 'I feel optimistic about tomorrow's exam'."
+  },
+  {
+    "id": "w15",
+    "term": "Prudent",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈpruː.dənt/",
+    "category": "Thinking",
+    "definition": "Showing good judgment and care for the future.",
+    "example": "It is prudent to review your notes before the test.",
+    "synonyms": ["wise", "sensible", "cautious"],
+    "tip": "Often used in the pattern 'It is prudent to + verb'."
+  },
+  {
+    "id": "w16",
+    "term": "Resilient",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/rɪˈzɪl.jənt/",
+    "category": "Growth",
+    "definition": "Able to recover quickly from difficulties.",
+    "example": "Resilient learners keep practicing after making mistakes.",
+    "synonyms": ["adaptable", "tough", "determined"],
+    "tip": "Used for both people bouncing back from setbacks and strong materials."
+  },
+  {
+    "id": "w17",
+    "term": "Sincere",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/sɪnˈsɪər/",
+    "category": "Character",
+    "definition": "Genuine in feelings or actions.",
+    "example": "She gave a sincere apology for the misunderstanding.",
+    "synonyms": ["heartfelt", "earnest", "genuine"],
+    "tip": "Great for formal letters, apologies, thanks, and praise."
+  },
+  {
+    "id": "w18",
+    "term": "Thrive",
+    "partOfSpeech": "verb",
+    "pronunciation": "/θraɪv/",
+    "category": "Growth",
+    "definition": "To grow or develop well.",
+    "example": "Students thrive when they practice regularly.",
+    "synonyms": ["flourish", "prosper", "grow"],
+    "tip": "Often paired with 'on': 'She thrives on creative challenges'."
+  },
+  {
+    "id": "w19",
+    "term": "Vivid",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈvɪv.ɪd/",
+    "category": "Communication",
+    "definition": "Producing strong, clear images in the mind.",
+    "example": "The story used vivid examples to explain the word.",
+    "synonyms": ["bright", "graphic", "striking"],
+    "tip": "Collocates naturally with 'memory', 'imagination', 'color', and 'description'."
+  },
+  {
+    "id": "w20",
+    "term": "Wary",
+    "partOfSpeech": "adjective",
+    "pronunciation": "/ˈweə.ri/",
+    "category": "Thinking",
+    "definition": "Careful because of possible danger or problems.",
+    "example": "Be wary of using a new word before you know its meaning.",
+    "synonyms": ["cautious", "alert", "guarded"],
+    "tip": "Almost always followed by 'of': 'wary of scams', 'wary of rushing'."
+  }
+]
